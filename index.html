@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17112f">
+  <title>COLORVERSE | A World Made By Everyone</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #17112f;
+      color: white;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: #ff70c5;
+    }
+
+    .login {
+      color: white;
+      text-decoration: none;
+      border: 1px solid #ffffff55;
+      padding: 11px 22px;
+      border-radius: 25px;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 50px 20px;
+      background:
+        radial-gradient(circle at 20% 30%, #ff62b8 0, transparent 25%),
+        radial-gradient(circle at 80% 20%, #715bff 0, transparent 28%),
+        radial-gradient(circle at 50% 100%, #00d9c5 0, transparent 30%);
+    }
+
+    .tag {
+      background: #ffffff20;
+      border: 1px solid #ffffff55;
+      padding: 10px 20px;
+      border-radius: 30px;
+      margin-bottom: 30px;
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      font-size: clamp(48px, 9vw, 100px);
+      font-weight: 900;
+      line-height: 1;
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      color: #ff83ce;
+    }
+
+    .description {
+      max-width: 600px;
+      font-size: 18px;
+      line-height: 1.7;
+      color: #e3ddf5;
+      margin-bottom: 35px;
+    }
+
+    .start-button {
+      background: linear-gradient(90deg, #ff65b8, #8b65ff);
+      color: white;
+      text-decoration: none;
+      padding: 17px 38px;
+      border-radius: 35px;
+      font-weight: bold;
+      font-size: 17px;
+      box-shadow: 0 8px 30px #a34cff55;
+      transition: transform 0.2s;
+    }
+
+    .start-button:hover {
+      transform: scale(1.06);
+    }
+
+    .features {
+      padding: 65px 8%;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 32px;
+      margin-bottom: 35px;
+    }
+
+    .feature-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+    }
+
+    .feature {
+      background: #ffffff0d;
+      border: 1px solid #ffffff20;
+      padding: 30px 20px;
+      border-radius: 22px;
+    }
+
+    .feature .emoji {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .feature h3 {
+      margin-bottom: 12px;
+      color: #ff91d2;
+    }
+
+    .feature p {
+      color: #c8c1dc;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #aaa1c2;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">COLORVERSE ✦</div>
+    <a class="login" href="#features">Keşfet</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="tag">A WORLD MADE BY EVERYONE</div>
+
+      <h1>YOUR WORLD.<br>
+        <span>YOUR PEOPLE.</span>
+      </h1>
+
+      <p class="description">
+        Dünyanın herhangi bir yerinde, hiç tanımadığın
+        biriyle yeni bir hikâyeye başla.
+        Tanış, keşfet, sohbet et ve kendi evrenini oluştur.
+      </p>
+
+      <a href="#features" class="start-button">
+        Evrenini Keşfet ✨
+      </a>
+    </section>
+
+    <section class="features" id="features">
+      <h2>Senin evreninde neler var?</h2>
+
+      <div class="feature-list">
+
+        <div class="feature">
+          <div class="emoji">🌍</div>
+          <h3>Random Meet</h3>
+          <p>Dünyanın farklı yerlerinden yeni insanlarla tanış.</p>
+        </div>
+
+        <div class="feature">
+          <div class="emoji">💬</div>
+          <h3>Private Chat</h3>
+          <p>Yeni arkadaşlarınla özel olarak mesajlaş.</p>
+        </div>
+
+        <div class="feature">
+          <div class="emoji">🪐</div>
+          <h3>Planet Rooms</h3>
+          <p>İlgi alanlarına göre sohbet odalarına katıl.</p>
+        </div>
+
+        <div class="feature">
+          <div class="emoji">🎨</div>
+          <h3>My Universe</h3>
+          <p>Kendi profilini ve evrenini istediğin gibi tasarla.</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 COLORVERSE · A WORLD MADE BY EVERYONE.
+  </footer>
+
+</body>
+</html>
